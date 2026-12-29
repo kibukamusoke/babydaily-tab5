@@ -1,0 +1,10 @@
+{
+  "id": "babydaily",
+  "name": "BabyDaily",
+  "version": 4,
+  "versionText": "0.4",
+  "api": 2,
+  "color": "#8e7cc3",
+  "background": 2,
+  "hosts": ["https://babytrackerapi.tvxlabs.com"]
+}
